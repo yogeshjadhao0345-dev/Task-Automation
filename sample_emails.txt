@@ -1,0 +1,6 @@
+Contact list
+------------
+Alice: alice.smith@example.com
+Bob can be reached at bob_99@mail.co.in or at support@company.org.
+Duplicate entry: alice.smith@example.com
+Invalid ones like hello@ or @world.com should be ignored.
